@@ -1,0 +1,187 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+* {
+    margin: 0;
+    padding: 0;
+}
+body{
+font-family: 'Times New Roman', Times, serif
+}
+
+a{ 
+    color: black;
+    text-decoration: none;
+}
+img {
+    width: 55%;
+    padding:100px
+}
+
+nav{
+    width: 60px;
+    display: flex;
+    margin-left: 350px;
+    margin-right: auto;
+}
+
+/* END OF RESET*/ 
+
+
+  /*NAVIGATION*/
+/* Add a black background color to the top navigation */
+.topnav {
+  background-color: rgb(173, 223, 220);
+  overflow: hidden;
+  margin-top: -50px;
+}
+
+/* Style the links inside the navigation bar */
+.topnav a {
+  color: #123037;
+  text-align: center;
+  padding: 20px 20px;
+  margin: 20px;
+  margin-left: 200px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+/* Change the color of links on hover */
+.topnav a:hover {
+  background-color: #ffffff;
+  color: rgb(173, 223, 220);
+}
+
+
+/* Add a color to the active/current link */
+.topnav a.hover {
+  background-color: #ffffff;
+  color: #3f5356
+}
+/*END OF NAV.*/
+
+
+h1 {
+    text-align: center;
+    font-family: "garamond-atf-micro", serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+h2{
+    font-family: "garamond-atf-micro", serif;
+    font-size: x-large;
+    text-align: center;
+    font-family: "garamond-atf-micro", serif;
+    margin-top: -500px;
+    margin-left: 890px;
+}
+ 
+h3{
+    font-family: "garamond-atf-micro", serif;
+    font-size: 20px;
+    margin-left: 2px;
+}
+h4{
+    text-align: center;
+    font-family: "garamond-atf-micro", serif;
+    font-weight: 600;
+    font-style: normal;
+    color:lightseagreen;
+    font-size: xx-large;
+}
+h5 {
+    font-size: 20px;
+    font-family:"garamond-atf-micro", serif;
+    margin:center;
+}
+h6 {
+font-size: 16px;
+font-family:"garamond-atf-micro", serif;
+font-size: small;
+text-align: center;
+margin-bottom: 10px;
+}
+p{
+font-size: 19px;
+width: 590px;
+height: 20px;
+margin-left: 1010px;
+margin-top: 30px;
+text-align: center;
+
+}
+input{
+    padding: 12px; 
+    height: 10px;
+    margin-top: 5.2%;
+    margin-left: 87px;
+}
+.hero {
+    max-width: 800px;
+    margin: 0px auto;
+}
+
+section{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 20%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.row {
+  display: flex;
+}
+
+/* FORM */ 
+.section-form{
+    background-color: aliceblue;
+    padding: 20px 80px 20px 80px;
+    width: 700px;
+    margin: 0px auto;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+.section-form h2 {
+    font-size: 1.5em;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: px;
+}
+
+.section-form input {
+    border: 1px solid black;
+    height:30px;
+    font-size: 16px;
+    padding: 4px;
+    width: 80%;
+}
+.section-form text area {
+    border: 1px solid black;
+    font-size: 16px;
+    padding: 4px;
+    width: 100%;
+}
+.button {
+    background-color: dodgerblue;
+    padding: 15px 24px 30px 24px;
+    margin: 0px auto;
+    width: fit-content;
+    border-radius: 10px;
+    color: white;
+    margin-top: 50px;
+    margin-left: 500px;
+}
+.button:hover {
+    opacity: 50%;
+}
+/* End of Form */ 
+hr {
+    margin-top: 500px;
+}
